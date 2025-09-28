@@ -1,0 +1,49 @@
+Specimen ID,General description,Body shape,Body length (cm),Body width (cm),Prostomium features,Buccal tentacles,Elytra pairs,Notochaete pairs,Neurochaete pairs,Harpoon  ,Harpoon description,Uniramous/biramous,Additional notes
+JC43,Complete,Elongate,3.5,0.6,Rounded - everted proboscis,2 present,14,12,26,Present ,"Anterior and posterior - sharp and barbed, black spines on harpoon",Biramous,Everted proboscis
+JC44,Incomplete,Elongate,4.4,0.7,Lobed,Absent ,10,5,16,Present,Broken at the anterior,Biramous,Small white felts present on some neurochaetae
+JC45,Complete,Dorsoventrally flattened,3.5,0.9,Lobed,2 present,19,14,20,Present ,"One present at anterior, black spines present but tip broken off ",Biramous,"Everted proboscis, filamentous notochaete, compound chaetae on neurochaete"
+JC46,Complete,Cigar,3.2,0.7,Lobed,2 present,9,11,18,Present ,"Barbed harpoons, black spines present on harpoons",Biramous,"White transparent strand attached to harpoon, maybe a broken cirrus"
+JC47,Complete,Ovate,5,1.2,Lobed,2 present,14,12,23,Absent,NA,Uniramous,"Fringe of distal hairs on neurochaetae, basal spur, compound chaetae "
+JC48,Complete,"Dorsoventrally flattened, elongate",4.6,0.7,Rounded  ,2 present,13,4,20,Present,"Posterior, black spines present but tip broken off ",Biramous,"Black foraminiferans present on 6th and 9th elytra pairs, more filamentous and capillary chaetae "
+JC49,Incomplete,Elongate,3.4,0.4,Rounded,1 present,11,12,17,Present ,"barbed harpoons, contains felt and black spines on harpoons",Biramous,"Filamentous, capillary neurochaetae"
+JC50,"Complete, twisted on itself","Elongate, long and dorosventrally flattened",3.7,0.6,Rounded and lobed,2 present ,9,12,18,Present ,"Pointy, no hairs, black spines present",Biramous,"Everted proboscis, distal filamentous chaetae"
+JC51,Complete,Cigar,3,0.7,Round,2 present ,9,10,22,Present ,"Sharp, straight harpoons on anterior and posterior ",Biramous,Everted proboscis 
+JC52,Complete ,Cigar/ovate,3,0.7,Rounded ,2 present,13,9,23,Present ,"Lots of broken ones on the posterior segments, black spines present, arroshead tip",Biramous,"Compound chaetae on harpoon, filamentous notochaetae"
+JC53,Complete,Dorsoventrally flattened/cigar,3.4,1,Lobed,2 present ,14,10,23,Not present ,Maybe broken off ,Biramous,"Long dorsal cirrus, long, golden capillary notochaetae and neurochaetae, foraminiferan present on first segment, white felts at the tip of some notochaetae, mucus like substances in between notochaetae "
+JC54,Complete ,Elongate ,3.5,0.9,Rounded and lobed ,2 present,12,8,30,Present,"Black spines, tiny, transparent appendage attached to harpoon, sharp tip and felt ",Biramous,2 black dots on last segment
+JC55,Complete,"Cigar, ovate",3.1,1,"Lobed, but can't see right occular peduncule",1 present,12,11,19,Present ,"Posterior and anterior, tips broken off, black spines present",Biramous,Everted proboscis 
+JC56,Completed,Cigar,3.3,0.6,Rounded,1 present,14,9,28,Not present ,NA,Biramous ,"Distal, filamentous cirri, foraminiferan present"
+JC58,Complete,Cigar,3.3,0.3,"Round, but can only see median antenna",Absent ,16,6,30,Not present ,NA,Biramous,A lot of notochaete broken off 
+JC59,Complaete,Cigar,1.6,0.9,Rounded,2 present,10,5,23,Present,"Spines on posterior harpoon, tip broken off ",Biramous,"White felts near the chaetae, thin capillary chaetae"
+JC60,Complete,"Ovate, dorsoventrally flattened",2.7,0.7,Rounded,1 present,11,9,29,Present ,"One long harpoon extending from the anterior, black spines present",Biramous,Capillary chaetae
+JC61,Complete,Cigar,1.6,0.4,Lobed and rounded,Absent ,10,0,17,Not present ,NA,Biramous,"Short and straight neuorochaetae, sometimes har to tell between ventral cirri and chaetae"
+JC62,Complete,Small,2.8,0.4,Lobed,1 present,15,11,12,Not present ,NA,Biramous,"Straight, capillary notochaetae and neurochaetae"
+JC63,Incomplete,Cigar,3.4,0.6,Rounded,2 present,11,15,17,Present,"Posterior and anterior, black spines present, pointy tip",Biramous,Straight neurochaetae and filamentous capillary notochaetae. Notochaete become more branched and filamentous towards the posterior
+JC64,Complete,Cigar,3,0.7,Rounded,2 present,11,8,26,Present,"Lots present, black spines, tips broken off ",Biramous,"Filamentous, thin chaetae on both dorsal and ventral cirri. Black protruding dots on posterior notochaetae, fringe of distal hairs on neuorochaetae"
+JC65,Complete,Cigar,3.2,0.4,Rounded,2 present,13,9,21,Present,"Tip broken off, black spines present",Biramous,"White felts underneath some elytra, foraminiferan present underneath an elytra"
+JC66,Incomplete,Ovate,2.6,0.5,"Tiny and round, longer median antenna ",2 present,12,5,13,Present,"Towards posterior, black spines present, tips broken off ",Biramous,Straight capillary chaetae
+JC67,Complete,Ovate,3,1.5,"Rounded, pointed tip",2 present,12,10,23,Present,"One at posterior, tip broken off, black spines present",Biramous,"Capillary chaetae, fringe of distal hairs, compound chaetae present towards posterior"
+JC263-071-Poly-001,Complete,Cigar,4.2,1,Rounded,2 present,15,11,12,Present,Barbed harpoons,NA,Straight an filamentous notochaete and neurochaete
+JC263-071-Poly-002,Complete,Ovate and elongate,3.4,0.9,Lobed,2 present,10,5,27,Not present ,NA,NA,"Thin capillary chaetae, most notochaete broken, everted proboscis "
+JC263-071-Poly-003,Complete,Ovate and elongate,3.7,0.7,Lobed,2 present,12,6,22,Not present ,NA,NA,"Thin capillary chaetae, most notochaete broken "
+JC263-071-Poly-004,Complete,Cigar,3,0.6,Pointy median antenna,Not present,12,14,21,Not present ,NA,NA,"More compact neurochaete than neurochaete, possibly presence of jaws"
+JC263-071-Poly-005,Complete,Ovate and elongate,3.9,0.6,Lobed,2 present,11,4,35,Present,Barbed harpoons,NA,"Dark, straight notochaete, fringe of distal hairs on neuorochaetae, a lot of notochaete broken "
+JC263-071-Poly-006,Complete,Cigar,2.8,0.5,Rounded,2 present,11,13,16,Present,"Anterior and posterior, barbed harpoons",NA,Long notochaete at the end - brown and orange
+JC263-071-Poly-007,Complete,"Elongate, dorsoventrally flat",3.9,0.7,Rounded,2 present,13,11,14,Not present ,NA,NA,"Straight, filamentous notochaete, more compact and straight neurochaetae - more bristles on neurochaete (fringe of distal hairs)"
+JC263-071-Poly-008,Incomplete,Oval ,2.9,0.7,Rounded,2 present,7,4,10,Not present ,NA,NA,Everted proboscis and stomach has come out - possible presence of jaws
+JC263-071-Poly-009,Complete,Cigar,2.2,0.7,Rounded,Not present,11,5,6,Not present ,NA,NA,"Everted proboscis, papillae on proboscis, 1 straight neurochaete and 5 bristle neurochaetae"
+JC263-071-Poly-010,Complete,Cigar,4.2,0.9,Rounded,Not present,14,5,44,Not present ,NA,NA,"Felt on prostomium, most notochaete broken off, 3 long and straight notochaetae"
+JC263-071-Poly-012,Complete,Ovate and elongate,3.6,0.9,Rounded,1 present,12,2,29,Not present ,NA,NA,"Most notochaete broken, felt on chaetae, fringe of distal hairs on neurochaetae"
+JC263-071-Poly-013,Complete,Cigar,3.5,0.8,Rounded,2 present,13,8,11,Not present ,NA,NA,"Most notochaete broken, felt on parapodia "
+JC263-071-Poly-014,Complete,Cigar,3.6,0.6,Rounded ,2 present,12,4,18,Not present ,NA,NA,"Straight, compact neurochaetae, most notochaetae broken off"
+JC263-071-Poly-015,Complete,Cigar,4.4,0.9,Lobed,1 present,12,6,9,Not present ,NA,NA,"A lot of bushy (bristles) neurochaetae, most notochaetae broken off "
+JC263-071-Poly-016,Complete,Cigar,3.3,0.5,Rounded,1 present,9,3,11,Not present ,NA,NA,Most notochaetae broken off 
+JC263-071-Poly-017,Complete,Elongate,5.3,1,Rounded ,2 present,13,1,11,Not present ,NA,NA,"Notochaetaes broken off, fleshy grey nodules coming off, damaged in the middle"
+JC263-071-Poly-018,Complete,Elongate,4.5,1,Obstructed,2 present,13,17,0,Present,Barbed harpoons,NA,"Capillary neurochaetae, compact, straight notochaetae"
+JC263-071-Poly-019,Complete,Ovate,5,0.5,Rounded,1 present,14,11,11,Present,Not described ,NA,
+JC263-071-Poly-020,Complete,Cigar,4,0.9,Rounded,1 present ,11,8,10,Not present ,NA,NA,Tips of notochaetae broken off 
+JC263-071-Poly-022,Complete,Ovate and elongate,3.6,0.8,Rounded,Not present,10,16,20,NA,NA,NA,"Neurochaetae compact, stomach coming out a little "
+JC263-071-Poly-023,Complete,Cigar,3.2,0.6,Only median antenna visible ,2 present ,12,3,22,NA,NA,NA,"Straight notochaetae, with fringe of distal hairs, most broken off, branched neurochaetae, paler than others collected "
+JC263-071-Poly-024,Complete,Cigar,3.2,0.8,Rounded,Not present,11,10,21,Not present ,NA,NA,"Straight, capillary and branched notochaetae and neurochaetae "
+JC263-071-Poly-025,Complete,Cigar,4.5,0.9,Rounded,2 present,15,30,9,NA,NA,NA,"Long thin straight neurochaetae, more on the left hand side, compact neurochaetae, worm paler in colour, some long neurochaetae"
+JC263-071-Poly-026,Complete,Ovate and elongate,3,0.4,Rounded,2 present ,11,4,15,Not present ,NA,NA,"5 compact neurochaetae, 10 capillary "
